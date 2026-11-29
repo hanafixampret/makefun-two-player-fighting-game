@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage-wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="help">
+    <span><b>P1</b> A/D move &middot; W jump &middot; S block &middot; F light &middot; G heavy &middot; V special</span>
+    <span><b>P2</b> &larr;/&rarr; move &middot; &uarr; jump &middot; &darr; block &middot; K light &middot; L heavy &middot; . special</span>
+    <span>Enter: start &middot; Esc: menu &middot; M: mute</span>
+  </div>
+</div>
+<script src="audio.js"></script>
+<script src="fighters.js"></script>
+<script src="input.js"></script>
+<script src="engine.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
